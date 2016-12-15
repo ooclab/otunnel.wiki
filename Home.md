@@ -2,5 +2,10 @@
 
 otunnel is a simple safe tunnel for peer-to-peer
 
-[使用说明](USAGE.zh_CN)
-[Usage](USAGE.en_US)
+## 中文手册
+
+- [使用说明](USAGE.zh_CN)
+
+## English Document
+
+- [Usage](USAGE.en_US)
