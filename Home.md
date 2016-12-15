@@ -2,4 +2,4 @@
 
 otunnel is a simple safe tunnel for peer-to-peer
 
-[中文Wiki](zh_CN/index)
+[使用说明](USAGE.zh_CN)
