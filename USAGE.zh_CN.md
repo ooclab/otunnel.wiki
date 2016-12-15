@@ -23,7 +23,8 @@
 举例：将 client 可以访问的 192.168.1.3:22 映射到 server 上的 10022 端口：
 
 ```
-./otunnel connect example.com:10000 -s longlonglongsecret -t 'r:192.168.1.3:22::10022'
+./otunnel connect example.com:10000 \
+    -s longlonglongsecret -t 'r:192.168.1.3:22::10022'
 ```
 
 现在访问 example.com:10022 即等于访问了 client 内网的 192.168.1.3:22 !
@@ -33,7 +34,8 @@
 举例：假设 example.com 的 127.0.0.1 网络有 3128 端口（你懂得），在 client 执行：
 
 ```
-./otunnel connect example.com:10000 -s longlonglongsecret -t 'f:127.0.0.1:20080:127.0.0.1:3128'
+./otunnel connect example.com:10000 \
+    -s longlonglongsecret -t 'f:127.0.0.1:20080:127.0.0.1:3128'
 ```
 
 现在 client 上的任何程序访问 20080 等于访问了 example.com 上的本地 3128 端口。
@@ -41,7 +43,8 @@
 如果希望 client 局域网内其他机器也能访问 20080 ，需要这样执行：
 
 ```
-./otunnel connect example.com:10000 -s longlonglongsecret -t 'f::20080:127.0.0.1:3128'
+./otunnel connect example.com:10000 \
+    -s longlonglongsecret -t 'f::20080:127.0.0.1:3128'
 ```
 
 **注意** 上面命令区别就是本地监听变成所有网口。
