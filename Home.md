@@ -9,6 +9,11 @@ otunnel is a simple safe tunnel for peer-to-peer
 
 QQ群：232629450
 
+### 相关博客
+
+- [内网穿透服务otunnel架设](https://vinga.tech/otunnel/) by [@fanvinga](https://github.com/fanvinga)
+
+
 ## English Document
 
 - [Usage](USAGE.en_US)
